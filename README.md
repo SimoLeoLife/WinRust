@@ -17,3 +17,13 @@ Scripts:
 - `fill.py`: adds the missing `it:` arms; prints `MISS` for English texts that have no Italian yet
 - `harness.py`: writes `/home/claude/harness/main.rs`, which compiles every Italian `tf!` template as `format!`
   (`rustc --edition 2024 main.rs`)
+- `strip.py`: `strip_it(src)` removes the `it:` arms, so a hand-edited file can be 3-way merged against upstream
+  without the translated lines getting in the way
+- `resolve.py`: `show(path)` / `resolve(path, choices)` for the conflict blocks left by
+  `git merge-file -L main -L base -L italian`
+
+When upstream adds a language (Arabic, then Polish in #3404) a plain rebase conflicts on almost every file, because
+the new arm lands on the same line as `it:`. Rebuild instead: start from upstream `main`, 3-way merge only the
+hand-edited files with their `it:` arms stripped, put the Italian column back in `catalog.rs` and the `Lang::It`
+block in `tables.rs`, then run `fill.py`. Italian stays last (after `pl`) in the enum, `Lang::ALL`, the code array,
+the README lists and the language count (16).

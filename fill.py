@@ -3,7 +3,7 @@ import sys, re, os, json
 sys.path.insert(0, '/home/claude/tools'); import rsi18n, maps
 ROOT = '/home/claude/winrust'
 EXTRA = json.load(open('/home/claude/tr/extra.json', encoding='utf-8')) if os.path.exists('/home/claude/tr/extra.json') else {}
-plain, ctx, multi = maps.build(); plain.update(EXTRA)
+plain, ctx, multi = maps.build(); plain = {**EXTRA, **plain}
 PH = re.compile(r'\{\{|\}\}|\{[^{}]*\}'); ph = lambda s: sorted(m for m in PH.findall(s) if m not in ('{{', '}}'))
 n = 0; miss = []
 for f in rsi18n.rust_files(ROOT):

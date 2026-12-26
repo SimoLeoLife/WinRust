@@ -2,7 +2,7 @@
 import os, re, sys, json
 
 SKIP_DIRS = {'.git', 'target', 'vendor', 'payload'}
-ARMS = {'ja', 'pt', 'zh', 'cs', 'tw', 'ko', 'tr', 'fr', 'de', 'es', 'uk', 'ar', 'it'}
+ARMS = {'ja', 'pt', 'zh', 'cs', 'tw', 'ko', 'tr', 'fr', 'de', 'es', 'uk', 'ar', 'pl', 'it'}
 
 
 def rust_files(root):
@@ -179,17 +179,19 @@ def calls(src):
         ru = decode(src[spans[0][0]:spans[0][1]])
         en = decode(src[spans[1][0]:spans[1][1]])
         arms = {}
+        aspans = {}
         last = 1
         for k in range(2, len(spans)):
             seg = src[spans[k][0]:spans[k][1]]
             nm = NAMED.match(seg)
             if nm and nm.group(1) in ARMS:
                 arms[nm.group(1)] = decode(seg[nm.end():])
+                aspans[nm.group(1)] = (spans[k][0] - 1, spans[k][1])
                 last = k
             else:
                 break
         yield {
-            'macro': m.group(1), 'pos': m.start(), 'ru': ru, 'en': en, 'arms': arms,
+            'macro': m.group(1), 'pos': m.start(), 'spans': aspans, 'ru': ru, 'en': en, 'arms': arms,
             'insert': spans[last][1], 'nargs': len(spans) - 1 - last,
             'line': src.count('\n', 0, m.start()) + 1,
             'multiline': '\n' in src[m.start():close],
