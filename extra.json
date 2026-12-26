@@ -53,5 +53,15 @@
  "No matches": "Nessuna corrispondenza",
  "{} and {} more": "{} e altri {}",
  "usage: plugin-launcher list | install <plugin>...|all [--wintools <list>] --yes | update <plugin>|all [--wintools <list>] | uninstall <plugin> | rollback --yes [--settings] | try [minutes] [--lang en|ru|ja|pt|zh|cs|es|de|fr|tr|zh-TW|ko|uk|ar|it]": "uso: plugin-launcher list | install <plugin>...|all [--wintools <elenco>] --yes | update <plugin>|all [--wintools <elenco>] | uninstall <plugin> | rollback --yes [--settings] | try [minuti] [--lang en|ru|ja|pt|zh|cs|es|de|fr|tr|zh-TW|ko|uk|ar|it]",
- "Delete your WinRust settings, reminders and search history too? Mods, unsaved Notepad text and registry backups stay.": "Eliminare anche le impostazioni di WinRust, i promemoria e la cronologia delle ricerche? Le mod, il testo non salvato di Blocco note e i backup del registro restano."
+ "Delete your WinRust settings, reminders and search history too? Mods, unsaved Notepad text and registry backups stay.": "Eliminare anche le impostazioni di WinRust, i promemoria e la cronologia delle ricerche? Le mod, il testo non salvato di Blocco note e i backup del registro restano.",
+ "Size columns to fit": "Adatta la larghezza delle colonne",
+ "Follow taskbar": "Come la barra",
+ "Island opacity": "Opacità dell'isola",
+ "Independent of taskbar opacity": "Indipendente dall'opacità della barra",
+ "Win+1…9 open the bar's apps": "Win+1…9 aprono le app della barra",
+ "Turn off to let komorebi and other programs receive the keys": "Disattiva per lasciare i tasti a komorebi e ad altri programmi",
+ "Search button on other monitors": "Pulsante Cerca sugli altri monitor",
+ "Months glide in the calendar": "I mesi scorrono nel calendario",
+ "Open the player": "Apri il lettore",
+ "Click the track to open its player": "Fai clic sul brano per aprirne il lettore"
 }
