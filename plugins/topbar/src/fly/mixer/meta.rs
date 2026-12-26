@@ -108,7 +108,7 @@ pub(in crate::fly) fn title() -> &'static str {
         ar: "خالط مستوى الصوت", ja: "音量ミキサー", pt: "Mixer de volume", zh: "音量合成器", cs: "Směšovač hlasitosti",
         es: "Mezclador de volumen", de: "Lautstärkemixer", fr: "Mélangeur de volume",
         tr: "Ses düzeyi karıştırıcısı", tw: "音量混音器", ko: "볼륨 믹서", uk: "Мікшер гучності", pl: "Mikser głośności"
-    )
+    , it: "Mixer volume")
 }
 
 pub(in crate::fly) fn sound_settings_label() -> &'static str {
@@ -117,7 +117,7 @@ pub(in crate::fly) fn sound_settings_label() -> &'static str {
         ar: "إعدادات الصوت", ja: "サウンド設定", pt: "Configurações de som", zh: "声音设置", cs: "Nastavení zvuku",
         es: "Configuración de sonido", de: "Soundeinstellungen", fr: "Paramètres audio",
         tr: "Ses ayarları", tw: "音效設定", ko: "소리 설정", uk: "Параметри звуку", pl: "Ustawienia dźwięku"
-    )
+    , it: "Impostazioni audio")
 }
 
 fn system_sounds_label() -> &'static str {
@@ -126,7 +126,7 @@ fn system_sounds_label() -> &'static str {
         ar: "أصوات النظام", ja: "システム サウンド", pt: "Sons do sistema", zh: "系统声音", cs: "Systémové zvuky",
         es: "Sonidos del sistema", de: "Systemklänge", fr: "Sons système", tr: "Sistem sesleri",
         tw: "系統音效", ko: "시스템 소리", uk: "Системні звуки", pl: "Dźwięki systemowe"
-    )
+    , it: "Suoni di sistema")
 }
 
 fn cached_exe_name(exe: &str) -> String {

@@ -88,7 +88,7 @@ pub(in crate::fly) fn start_layout(w: i32) -> StartLayout {
                 tr: "Sabitlenenler",
                 tw: "已釘選",
                 ko: "고정됨", uk: "Закріплені", pl: "Przypięte"
-            ),
+            , it: "Fissati"),
             top: y,
             bottom: y + START_HEADER_H,
         });
@@ -111,7 +111,7 @@ pub(in crate::fly) fn start_layout(w: i32) -> StartLayout {
 
     if recent_count > 0 {
         nodes.push(StartNode::SectionHeader {
-            text: t!("Недавние", "Recent", ar: "الأخيرة", zh: "最近使用", es: "Recientes", tw: "最近使用", uk: "Нещодавні", fr: "Récentes", de: "Zuletzt verwendet", tr: "Son kullanılanlar", pl: "Ostatnie"),
+            text: t!("Недавние", "Recent", ar: "الأخيرة", zh: "最近使用", es: "Recientes", tw: "最近使用", uk: "Нещодавні", fr: "Récentes", de: "Zuletzt verwendet", tr: "Son kullanılanlar", pl: "Ostatnie", it: "Recenti"),
             top: y,
             bottom: y + START_HEADER_H,
         });
@@ -149,7 +149,7 @@ pub(in crate::fly) fn start_layout(w: i32) -> StartLayout {
                 tr: "Tümü",
                 tw: "全部",
                 ko: "모두", uk: "Усі", pl: "Wszystkie"
-            ),
+            , it: "Tutte"),
             top: y,
             bottom: y + START_HEADER_H,
         });
