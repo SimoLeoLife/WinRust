@@ -27,5 +27,13 @@
  "Energy": "Energia",
  "Pressure": "Pressione",
  "Angle": "Angolo",
- "(value not set)": "(valore non impostato)"
+ "(value not set)": "(valore non impostato)",
+ "Slide show\tF5": "Presentazione\tF5",
+ "Select none": "Deseleziona tutto",
+ "Invert selection": "Inverti selezione",
+ "Select": "Selezione",
+ "Other copies of a pinned program join its pin": "Le altre copie di un programma fissato si uniscono al suo pulsante",
+ "For example the installed program and a portable copy: the same file name, and the same name in the file's properties": "Ad esempio il programma installato e una copia portatile: lo stesso nome di file e lo stesso nome nelle proprietà del file",
+ "Reopen closed tab\tCtrl+Shift+T": "Riapri scheda chiusa\tCtrl+Shift+T",
+ "Encoding and line ends…": "Codifica e fine riga…"
 }
