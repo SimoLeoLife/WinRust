@@ -79,5 +79,7 @@
  "Copy changed or could not be verified. Kept: {}": "La copia è cambiata o non è stato possibile verificarla. Conservati: {}",
  "Computer": "Computer",
  "No computers found. Network discovery may be turned off": "Nessun computer trovato. L'individuazione rete potrebbe essere disattivata",
- "Network computers": "Computer in rete"
+ "Network computers": "Computer in rete",
+ "Previous tabs": "Schede precedenti",
+ "Next tabs": "Schede successive"
 }
