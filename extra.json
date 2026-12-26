@@ -68,5 +68,13 @@
  "Could not print the picture.": "Impossibile stampare l'immagine.",
  "Show all apps as a list": "Mostra tutte le app come elenco",
  "Group by the first letter of the name": "Raggruppa per iniziale del nome",
- "Could not save the Start menu settings.": "Impossibile salvare le impostazioni del menu Start."
+ "Could not save the Start menu settings.": "Impossibile salvare le impostazioni del menu Start.",
+ "Main bar": "Barra principale",
+ "Bar": "Barra",
+ "Its own settings for this bar": "Impostazioni proprie per questa barra",
+ "This bar looks like the main one.": "Questa barra ha l'aspetto di quella principale.",
+ "On this bar": "Su questa barra",
+ "Unopened pinned apps": "App fissate non aperte",
+ "Hide the bar": "Nascondi la barra",
+ "Copy changed or could not be verified. Kept: {}": "La copia è cambiata o non è stato possibile verificarla. Conservati: {}"
 }
