@@ -76,5 +76,8 @@
  "On this bar": "Su questa barra",
  "Unopened pinned apps": "App fissate non aperte",
  "Hide the bar": "Nascondi la barra",
- "Copy changed or could not be verified. Kept: {}": "La copia è cambiata o non è stato possibile verificarla. Conservati: {}"
+ "Copy changed or could not be verified. Kept: {}": "La copia è cambiata o non è stato possibile verificarla. Conservati: {}",
+ "Computer": "Computer",
+ "No computers found. Network discovery may be turned off": "Nessun computer trovato. L'individuazione rete potrebbe essere disattivata",
+ "Network computers": "Computer in rete"
 }
