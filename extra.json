@@ -1,5 +1,13 @@
 {
  "Hibernate button on the bar": "Pulsante Iberna sulla barra",
  "Dynamic auto-sort": "Ordinamento automatico dinamico",
- "Insert": "Inserisci"
+ "Insert": "Inserisci",
+ "Could not open the login page": "Impossibile aprire la pagina di accesso",
+ "Sign in required": "Accesso richiesto",
+ "Open login page": "Apri la pagina di accesso",
+ "Shapes": "Forme",
+ "Blur & Redact": "Sfoca e oscura",
+ "Undo": "Annulla",
+ "Clear": "Cancella",
+ "Sign in required · click to sign in": "Accesso richiesto · fai clic per accedere"
 }
