@@ -35,5 +35,21 @@
  "Mini": "Mini",
  "Wheel on the left half of the bar changes brightness": "La rotellina sulla metà sinistra della barra cambia la luminosità",
  "Right half adjusts volume; on a vertical bar, top half adjusts brightness": "La metà destra regola il volume; su una barra verticale, la metà superiore regola la luminosità",
- "right half adjusts volume; on a side bar, top and bottom halves": "la metà destra regola il volume; su una barra laterale, le metà superiore e inferiore"
+ "right half adjusts volume; on a side bar, top and bottom halves": "la metà destra regola il volume; su una barra laterale, le metà superiore e inferiore",
+ "Could not open the folder without elevation. Try opening it from your normal desktop session.": "Impossibile aprire la cartella senza privilegi elevati. Prova ad aprirla dalla normale sessione desktop.",
+ "Adaptive brightness": "Luminosità adattiva",
+ "No ambient light sensor detected": "Nessun sensore di luce ambientale rilevato",
+ "PrtSc hotkey, magnifier, format and sound recording.": "Tasto Stamp, lente, formato e registrazione audio.",
+ "Main monitor": "Monitor principale",
+ "Name template (topbar-shot.txt)": "Modello del nome (topbar-shot.txt)",
+ "1 hour": "1 ora",
+ "12 hours": "12 ore",
+ "24 hours": "24 ore",
+ "72 hours": "72 ore",
+ "Hotkey, where to save and format": "Tasto di scelta rapida, percorso di salvataggio e formato",
+ "Name template (text file)": "Modello del nome (file di testo)",
+ "Could not prepare the screenshot": "Impossibile preparare lo screenshot",
+ "empty answer from the server": "risposta vuota dal server",
+ "Uploading the screenshot…": "Caricamento dello screenshot…",
+ "Windows refused this image-hijack (IFEO) key write. If the error above is 'access denied', security software (Defender tamper protection, Huorong, 360) or a work/school policy is usually blocking it: check its block log, allow WinRust, and install again. Details: install.log.": "Windows ha rifiutato la scrittura di questa chiave di image hijack (IFEO). Se l'errore qui sopra è «accesso negato», di solito la blocca un software di sicurezza (protezione antimanomissione di Defender, Huorong, 360) o un criterio aziendale/scolastico: controlla il suo registro dei blocchi, consenti WinRust e ripeti l'installazione. Dettagli: install.log."
 }
